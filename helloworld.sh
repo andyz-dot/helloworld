@@ -1,8 +1,8 @@
 #! /bin/bash
 
 func(){
-
-echo "hello world"
+#edited
+echo "hello world 67"
 
 }
 
